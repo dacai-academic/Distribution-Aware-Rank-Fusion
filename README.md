@@ -3,7 +3,7 @@
 ```
 conda create -n rag python=3.12
 conda activate rag
-pip install -r requirements.xtx
+pip install -r requirements.txt
 ```
 
 ## Introduction
